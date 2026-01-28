@@ -1,0 +1,31 @@
+.container {
+  max-width: 600px;
+  margin: 20px auto;
+}
+
+.inputGroup {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.todoItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  
+  &.done {
+    .content {
+      text-decoration: line-through;
+      color: #999;
+    }
+  }
+
+  .content {
+    flex: 1;
+    margin: 0 10px;
+    font-size: 16px;
+    cursor: pointer;
+  }
+}

@@ -36,6 +36,18 @@
 		component: './RandomUser',
 		icon: 'ArrowsAltOutlined',
 	},
+	{
+		path: '/bai-tap/doan-so',
+		name: 'DoanSo', 
+		component: './BaiTap/DoanSo',
+		icon: 'SmileOutlined',
+	},
+	{
+		path: '/bai-tap/todo-list',   
+		name: 'TodoList',             
+		component: './BaiTap/TodoList', 
+		icon: 'OrderedListOutlined',  
+	},
 
 	// DANH MUC HE THONG
 	// {
